@@ -26,7 +26,7 @@ h3{font-size:1.25rem;margin-bottom:.4rem}
 .lead{font-size:1.2rem;margin-top:1rem}
 .shot{width:100%;max-height:520px;object-fit:contain}
 .hero .shot[src$="mocap.png"],.hero .shot[src*="tela"]{width:auto;max-width:100%;max-height:500px;margin-inline:auto;border-radius:20px}
-.hero .shot[src$="imagem1.jpg"]{border-radius:20px}
+.hero .shot[src$="imagem1.png"]{border-radius:20px}
 .phone{width:min(252px,100%);margin-inline:auto;border-radius:20px}
 .actions{margin-top:1.5rem}
 .btn{display:inline-block;background:var(--coral);color:#fff;border:0;border-radius:999px;padding:.75rem 1.5rem;font:600 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
